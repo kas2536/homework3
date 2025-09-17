@@ -4,7 +4,7 @@ body {
     color: #333;
     line-height: 1.6;
 
-    /* CSS Grid Layout */
+    /* Grid Layout PAr */
     display: grid;
     grid-template-areas:
         "header header"
@@ -187,7 +187,6 @@ th {
     padding: 10px 20px;
     border-radius: 25px;
     text-decoration: none;
-    transition: background-color 0.3s ease;
     display: inline-block;
 }
 
